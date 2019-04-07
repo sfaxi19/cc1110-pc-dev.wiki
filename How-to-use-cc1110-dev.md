@@ -54,3 +54,4 @@ int main(int args, char** argv)
 ```void cc1110::Init38kbps  (settings_s & settings);``` - ***38.4 kb/s***<br>
 ```void cc1110::Init2_4kbps (settings_s & settings);``` - ***2.4 kb/s***<br>
 ```void cc1110::Init1_2kbps (settings_s & settings);``` - ***1.2 kb/s***<br>
+#### If you want to use SmartRFStudio to configure RF registers follow [this link](https://github.com/sfaxi19/cc1110-pc-dev/wiki/How-to-use-SmartRFstudio-for-configure-RF-registers).
