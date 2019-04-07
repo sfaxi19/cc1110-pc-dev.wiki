@@ -16,4 +16,4 @@
 ![View registers](https://raw.githubusercontent.com/wiki/sfaxi19/cc1110-pc-dev/resources/4.jpg)
 7. Selection all registers
 ![View registers](https://raw.githubusercontent.com/wiki/sfaxi19/cc1110-pc-dev/resources/5.jpg)
-8. Done. Save autogen function to your code. And use it for init radio ***settings*** like ***InitSpeed500kbps*** from [example_rx.cpp](https://github.com/sfaxi19/cc1110-pc-dev/blob/master/example_rx.cpp) example code.
+8. Done. Save autogen function to your code. And use it for init radio ***settings*** like ```InitSpeed500kbps``` from [example_rx.cpp](https://github.com/sfaxi19/cc1110-pc-dev/blob/master/example_rx.cpp) code.
