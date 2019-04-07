@@ -7,11 +7,13 @@
 ## Configure RF registers by SmartRf Studio:
 1. Run SmartRF Studio and open ***Device control panel*** for your device (CC1110 module)
 2. Switch to ***Expert mode*** and tick on ***View->Register View*** and ***View->RF Parameters***
-![View registers](https://raw.githubusercontent.com/wiki/square/okhttp/interceptors@2x.png)
-
+![View registers](https://raw.githubusercontent.com/wiki/sfaxi19/cc1110-pc-dev/resources/1.jpg)
 3. Make changes to the ***RF parameters***
-4. You may see what registers contain
+![View registers](https://raw.githubusercontent.com/wiki/sfaxi19/cc1110-pc-dev/resources/2.jpg)
 5. Press ***Register Export*** to export registers
+![View registers](https://raw.githubusercontent.com/wiki/sfaxi19/cc1110-pc-dev/resources/3.jpg)
 6. Choose ***RF settings cc1110-dev*** template
+![View registers](https://raw.githubusercontent.com/wiki/sfaxi19/cc1110-pc-dev/resources/4.jpg)
 7. Selection all registers
+![View registers](https://raw.githubusercontent.com/wiki/sfaxi19/cc1110-pc-dev/resources/5.jpg)
 8. Done. Save autogen function to your code. And use it for init radio ***settings*** like cc1110::Init500kbps from [this](https://github.com/sfaxi19/cc1110-pc-dev/wiki/How-to-use-cc1110-dev) example.
