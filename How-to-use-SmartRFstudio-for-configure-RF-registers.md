@@ -6,7 +6,9 @@
 * ***Restart SmartRf Studio***
 ## Configure RF registers by SmartRf Studio:
 1. Run SmartRF Studio and open ***Device control panel*** for your device (CC1110 module)
-2. Switch to ***Expert mode***
+2. Switch to ***Expert mode*** and tick on ***View->Register View*** and ***View->RF Parameters***
+![View registers](https://raw.githubusercontent.com/wiki/square/okhttp/interceptors@2x.png)
+
 3. Make changes to the ***RF parameters***
 4. You may see what registers contain
 5. Press ***Register Export*** to export registers
